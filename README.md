@@ -26,10 +26,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0125-valid-palindrome](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0125-valid-palindrome) |
 | [0143-reorder-list](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0143-reorder-list) |
+| [3983-subsequence-after-one-replacement](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## String
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0125-valid-palindrome) |
+| [3983-subsequence-after-one-replacement](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Binary Search
 |  |
 | ------- |
