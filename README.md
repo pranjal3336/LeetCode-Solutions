@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0002-add-two-numbers) |
 | [0138-copy-list-with-random-pointer](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0138-copy-list-with-random-pointer) |
 | [0143-reorder-list](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0143-reorder-list) |
 ## Stack
@@ -53,10 +54,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0002-add-two-numbers) |
 | [0143-reorder-list](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0143-reorder-list) |
 | [0390-elimination-game](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0390-elimination-game) |
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0002-add-two-numbers) |
 | [0390-elimination-game](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0390-elimination-game) |
 <!---LeetCode Topics End-->
