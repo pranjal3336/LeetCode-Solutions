@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0036-valid-sudoku](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0036-valid-sudoku) |
 | [0238-product-of-array-except-self](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0238-product-of-array-except-self) |
+| [1547-minimum-cost-to-cut-a-stick](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/1547-minimum-cost-to-cut-a-stick) |
 ## Hash Table
 |  |
 | ------- |
@@ -65,4 +66,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0002-add-two-numbers) |
 | [0390-elimination-game](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0390-elimination-game) |
 | [0445-add-two-numbers-ii](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0445-add-two-numbers-ii) |
+## Dynamic Programming
+|  |
+| ------- |
+| [1547-minimum-cost-to-cut-a-stick](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/1547-minimum-cost-to-cut-a-stick) |
+## Sorting
+|  |
+| ------- |
+| [1547-minimum-cost-to-cut-a-stick](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/1547-minimum-cost-to-cut-a-stick) |
 <!---LeetCode Topics End-->
