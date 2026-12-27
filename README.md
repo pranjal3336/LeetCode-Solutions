@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0125-valid-palindrome) |
+| [3894-traffic-signal-color](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Binary Search
 |  |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0002-add-two-numbers) |
 | [0390-elimination-game](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0390-elimination-game) |
 | [0445-add-two-numbers-ii](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0445-add-two-numbers-ii) |
+| [3894-traffic-signal-color](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -74,4 +76,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/1547-minimum-cost-to-cut-a-stick) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
