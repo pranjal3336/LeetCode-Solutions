@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
+| [0031-next-permutation](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0031-next-permutation) |
 | [0036-valid-sudoku](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0036-valid-sudoku) |
 | [0057-insert-interval](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0057-insert-interval) |
 | [0238-product-of-array-except-self](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0238-product-of-array-except-self) |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0031-next-permutation](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0031-next-permutation) |
 | [0125-valid-palindrome](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0125-valid-palindrome) |
 | [0143-reorder-list](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0143-reorder-list) |
 | [3983-subsequence-after-one-replacement](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/3983-subsequence-after-one-replacement) |
