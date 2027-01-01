@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0042-trapping-rain-water) |
 | [0057-insert-interval](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0057-insert-interval) |
 | [0238-product-of-array-except-self](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0238-product-of-array-except-self) |
+| [0347-top-k-frequent-elements](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0560-subarray-sum-equals-k](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0560-subarray-sum-equals-k) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/1547-minimum-cost-to-cut-a-stick) |
 ## Hash Table
@@ -21,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0036-valid-sudoku](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0036-valid-sudoku) |
 | [0138-copy-list-with-random-pointer](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0138-copy-list-with-random-pointer) |
+| [0347-top-k-frequent-elements](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0560-subarray-sum-equals-k](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0560-subarray-sum-equals-k) |
 ## Matrix
 |  |
@@ -53,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
+| [0347-top-k-frequent-elements](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
 ## Linked List
 |  |
 | ------- |
@@ -87,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/1547-minimum-cost-to-cut-a-stick) |
 ## Simulation
 |  |
@@ -96,4 +100,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0042-trapping-rain-water) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
+## Counting
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
