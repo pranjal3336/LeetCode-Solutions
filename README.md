@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0031-next-permutation](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0031-next-permutation) |
 | [0036-valid-sudoku](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0036-valid-sudoku) |
+| [0042-trapping-rain-water](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0042-trapping-rain-water) |
 | [0057-insert-interval](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0057-insert-interval) |
 | [0238-product-of-array-except-self](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0238-product-of-array-except-self) |
 | [0560-subarray-sum-equals-k](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0560-subarray-sum-equals-k) |
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0031-next-permutation](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0031-next-permutation) |
+| [0042-trapping-rain-water](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0042-trapping-rain-water) |
 | [0125-valid-palindrome](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0125-valid-palindrome) |
 | [0143-reorder-list](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0143-reorder-list) |
 | [3983-subsequence-after-one-replacement](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/3983-subsequence-after-one-replacement) |
@@ -61,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0042-trapping-rain-water) |
 | [0143-reorder-list](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0143-reorder-list) |
 | [0445-add-two-numbers-ii](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0445-add-two-numbers-ii) |
 ## Recursion
@@ -79,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0042-trapping-rain-water) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/1547-minimum-cost-to-cut-a-stick) |
 ## Sorting
 |  |
@@ -88,4 +92,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3894-traffic-signal-color](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
