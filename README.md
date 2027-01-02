@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0049-group-anagrams) |
 | [0057-insert-interval](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0057-insert-interval) |
+| [0079-word-search](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0079-word-search) |
 | [0238-product-of-array-except-self](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0238-product-of-array-except-self) |
 | [0347-top-k-frequent-elements](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0560-subarray-sum-equals-k](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0560-subarray-sum-equals-k) |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0036-valid-sudoku) |
+| [0079-word-search](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0079-word-search) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -47,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0049-group-anagrams) |
+| [0079-word-search](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0079-word-search) |
 | [0125-valid-palindrome](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0125-valid-palindrome) |
 | [3894-traffic-signal-color](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/3983-subsequence-after-one-replacement) |
@@ -120,4 +123,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
+## Backtracking
+|  |
+| ------- |
+| [0079-word-search](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0079-word-search) |
+## Depth-First Search
+|  |
+| ------- |
+| [0079-word-search](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0079-word-search) |
 <!---LeetCode Topics End-->
