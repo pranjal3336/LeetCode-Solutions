@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0031-next-permutation) |
 | [0036-valid-sudoku](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0036-valid-sudoku) |
 | [0042-trapping-rain-water](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0042-trapping-rain-water) |
+| [0049-group-anagrams](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0049-group-anagrams) |
 | [0057-insert-interval](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0057-insert-interval) |
 | [0238-product-of-array-except-self](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0238-product-of-array-except-self) |
 | [0347-top-k-frequent-elements](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
@@ -21,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0036-valid-sudoku](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0036-valid-sudoku) |
+| [0049-group-anagrams](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0049-group-anagrams) |
 | [0138-copy-list-with-random-pointer](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0138-copy-list-with-random-pointer) |
 | [0347-top-k-frequent-elements](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0560-subarray-sum-equals-k](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0560-subarray-sum-equals-k) |
@@ -44,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0049-group-anagrams) |
 | [0125-valid-palindrome](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0125-valid-palindrome) |
 | [3894-traffic-signal-color](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/3983-subsequence-after-one-replacement) |
@@ -90,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0049-group-anagrams) |
 | [0347-top-k-frequent-elements](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/pranjal3336/LeetCode-Solutions/tree/master/1547-minimum-cost-to-cut-a-stick) |
 ## Simulation
